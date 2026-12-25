@@ -58,7 +58,9 @@ ul, ol { margin: 0; padding: 0; }
 .head--stack > h2, .head--stack > .lead { grid-column: 1 / span 8; }
 
 /* ---------- hero ---------- */
-.halves { display: grid; grid-template-columns: minmax(var(--gutter), 1fr) minmax(0, calc((var(--container) - 2 * var(--gutter)) * var(--halves-open, 0.58))) minmax(0, calc((var(--container) - 2 * var(--gutter)) * (1 - var(--halves-open, 0.58)))) minmax(var(--gutter), 1fr); }
+/* The two inner tracks share the container's width in a fixed ratio at every screen size; the outer tracks are the gutters. */
+.halves { --halves-width: min(100% - 2 * var(--gutter), var(--container) - 2 * var(--gutter)); display: grid; grid-template-columns: minmax(var(--gutter), 1fr) calc(var(--halves-width) * var(--halves-open, 0.58)) calc(var(--halves-width) * (1 - var(--halves-open, 0.58))) minmax(var(--gutter), 1fr); }
+.halves > * { min-width: 0; }
 .halves__open { grid-column: 2; padding: var(--space-2xl) var(--space-2xl) var(--space-2xl) 0; }
 .halves__sealed { grid-column: 3 / -1; padding: var(--space-2xl) var(--gutter) var(--space-2xl) var(--space-2xl); }
 .hero { min-height: min(calc(100dvh - var(--nav-height)), 860px); border-bottom: var(--rule-bold) solid var(--color-ink); }
