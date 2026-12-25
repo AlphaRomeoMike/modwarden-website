@@ -20,7 +20,7 @@
   <div class="container">
     <div class="head">
       <h2>Connect your app</h2>
-      <p class="lead">Have your ModWarden address ready. It starts with <code>https://</code>.</p>
+      <p class="lead">Create your account in the web vault first, then have your ModWarden address ready.</p>
     </div>
     <div class="apps__grid">
       <div class="tabs" data-tabs="app_tab">
@@ -37,7 +37,7 @@
             <li><p>Install <a href="https://bitwarden.com/download/" data-ev="app_download_click" data-ev-params='{"platform":"ios"}'>Bitwarden from the App Store</a>.</p></li>
             <li><p>On the login screen, tap the server menu. It reads <strong>Logging in on</strong>. Choose <strong>Self-hosted</strong>.</p></li>
             <li><p>Type your ModWarden address into <strong>Server URL</strong> and save.</p></li>
-            <li><p>Log in with your email and master password, or create your account.</p></li>
+            <li><p>Log in with your email and master password.</p></li>
           </ol>
         </div>
         <div class="tabs__panel" role="tabpanel" id="panel-android" aria-labelledby="tab-android" tabindex="0">
@@ -46,7 +46,7 @@
             <li><p>Install <a href="https://bitwarden.com/download/" data-ev="app_download_click" data-ev-params='{"platform":"android"}'>Bitwarden from Google Play</a>.</p></li>
             <li><p>On the login screen, tap the server menu. It reads <strong>Logging in on</strong>. Choose <strong>Self-hosted</strong>.</p></li>
             <li><p>Type your ModWarden address into <strong>Server URL</strong> and save.</p></li>
-            <li><p>Log in with your email and master password, or create your account.</p></li>
+            <li><p>Log in with your email and master password.</p></li>
           </ol>
         </div>
         <div class="tabs__panel" role="tabpanel" id="panel-browser" aria-labelledby="tab-browser" tabindex="0">
@@ -102,7 +102,7 @@
       <p class="lead">Your ModWarden address is also a full web vault. Open it in any browser.</p>
     </div>
     <ul class="facts">
-      <li><b>Open</b><span>Go to your address and log in. Nothing to install.</span></li>
+      <li><b>Open</b><span>Go to your address to create your account or log in. Nothing to install.</span></li>
       <li><b>Install</b><span>Add it to your home screen or dock from the browser menu.</span></li>
       <li><b>Offline</b><span>Once installed, the vault opens without a connection.</span></li>
     </ul>
@@ -125,8 +125,8 @@
         <div class="qa__a"><p>Enter the full address, starting with <code>https://</code> and with nothing after the domain. For example <code>https://vault.example.com</code>.</p></div>
       </details>
       <details class="qa" id="q-invite">
-        <summary>Creating an account asks for an invite code</summary>
-        <div class="qa__a"><p>The first account on a new server becomes its owner. After that, every new account needs an invite code, which the owner creates in the Admin Panel of the web vault.</p></div>
+        <summary>Where do I create my account?</summary>
+        <div class="qa__a"><p>In the web vault: open your ModWarden address in a browser and choose Create Account. The apps can log in but cannot register. The first account on a new server becomes its owner, and every later account needs an invite code from the owner's Admin Panel.</p></div>
       </details>
       <details class="qa" id="q-passkeys-move">
         <summary>My passkey stopped working after the address changed</summary>
