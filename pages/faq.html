@@ -1,0 +1,113 @@
+<!--
+{
+  "path": "/faq/",
+  "title": "ModWarden questions and answers",
+  "description": "Answers about ModWarden: what it costs, how it works with Bitwarden apps, who can read your passwords, where your data lives and what it does not do.",
+  "crumb": "FAQ",
+  "nav": "faq",
+  "faq": true
+}
+-->
+<section class="banner">
+  <div class="container banner__grid">
+    <ol class="crumbs"><li><a href="/">Home</a></li><li aria-current="page">FAQ</li></ol>
+    <h1>Questions and answers</h1>
+    <p class="lead">Plain answers about cost, apps, security and hosting.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container rows">
+    <div class="rows__head"><h2>The basics</h2></div>
+    <div class="rows__body">
+      <details class="qa" id="q-what">
+        <summary>What is ModWarden?</summary>
+        <div class="qa__a"><p>ModWarden is a free, open source password manager. It is a server that the official Bitwarden apps can connect to, plus its own web vault. It runs on Cloudflare Workers, so there is no machine for you to maintain.</p></div>
+      </details>
+      <details class="qa" id="q-free">
+        <summary>Is ModWarden really free?</summary>
+        <div class="qa__a"><p>Yes. The code is open source under the LGPL-3.0 licence, and the default setup runs on Cloudflare's free plan with no card on file. You would only pay if you chose a paid Cloudflare plan yourself.</p></div>
+      </details>
+      <details class="qa" id="q-bitwarden">
+        <summary>Is ModWarden made by Bitwarden?</summary>
+        <div class="qa__a"><p>No. ModWarden is an independent project that speaks the same protocol as the Bitwarden apps. It is not affiliated with or endorsed by Bitwarden Inc. Please do not send ModWarden questions to the Bitwarden team.</p></div>
+      </details>
+      <details class="qa" id="q-signup">
+        <summary>Can I sign up for an account here?</summary>
+        <div class="qa__a"><p>No. ModWarden is software you run yourself, and this site holds no vaults. <a href="/self-host/">Deploy your own</a>, or ask someone who runs ModWarden for their address and an invite code.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container rows">
+    <div class="rows__head"><h2>Using it</h2></div>
+    <div class="rows__body">
+      <details class="qa" id="q-apps">
+        <summary>Does it work with my Bitwarden apps?</summary>
+        <div class="qa__a"><p>Yes. The official mobile apps, desktop apps, browser extensions and command line tool all connect once you enter your ModWarden address as a self-hosted server. <a href="/apps/">See the steps for each app</a>.</p></div>
+      </details>
+      <details class="qa" id="q-import">
+        <summary>Can I move my passwords from Bitwarden or another manager?</summary>
+        <div class="qa__a"><p>Yes. Export from your current manager, then use Import in the ModWarden web vault. It reads Bitwarden JSON, CSV and ZIP exports.</p></div>
+      </details>
+      <details class="qa" id="q-offline">
+        <summary>Can I reach my passwords without a connection?</summary>
+        <div class="qa__a"><p>Yes. The Bitwarden apps keep an encrypted copy of your vault on the device, and the ModWarden web vault opens offline once you have installed it as an app.</p></div>
+      </details>
+      <details class="qa" id="q-family">
+        <summary>Can my family or team use the same server?</summary>
+        <div class="qa__a"><p>Yes. The owner creates invite codes and each person gets a private vault. ModWarden has no organizations or shared collections, so to hand over a password use Send, which shares a note or a file through a link.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container rows">
+    <div class="rows__head"><h2>Security</h2></div>
+    <div class="rows__body">
+      <details class="qa" id="q-read">
+        <summary>Can anyone else read my passwords?</summary>
+        <div class="qa__a"><p>No. Your apps encrypt the vault with a key made from your master password, and the server stores only the result. <a href="/security/">See what the server can and cannot see</a>.</p></div>
+      </details>
+      <details class="qa" id="q-forgot">
+        <summary>What if I forget my master password?</summary>
+        <div class="qa__a"><p>Nobody can recover it, because nobody else has the key. That is what keeps the vault private. Write the password down somewhere safe and keep an export or a backup.</p></div>
+      </details>
+      <details class="qa" id="q-two-step">
+        <summary>Does it support two-step login and passkeys?</summary>
+        <div class="qa__a"><p>Yes. You can protect your account with an authenticator app, a YubiKey or a passkey, and keep recovery codes for emergencies. You can also log in to the web vault with a passkey.</p></div>
+      </details>
+      <details class="qa" id="q-audit">
+        <summary>Has ModWarden been audited?</summary>
+        <div class="qa__a"><p>No. It is a community project and has not had an independent security audit. The code is public, and security reports are welcome through GitHub's private reporting.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section section--last">
+  <div class="container rows">
+    <div class="rows__head"><h2>Hosting</h2></div>
+    <div class="rows__body">
+      <details class="qa" id="q-where">
+        <summary>Where is my data stored?</summary>
+        <div class="qa__a"><p>In your own Cloudflare account: the encrypted vault in a D1 database, and attachments in KV or R2. The people who write ModWarden have no access to it.</p></div>
+      </details>
+      <details class="qa" id="q-limits">
+        <summary>What are the limits of the free setup?</summary>
+        <div class="qa__a"><p>With the default KV storage you get 1 GB for attachments and Send files, and a single file can be up to 25 MiB. Cloudflare's free plan also has daily request limits. Personal and family use normally stays well inside them.</p></div>
+      </details>
+      <details class="qa" id="q-vaultwarden">
+        <summary>How is it different from Vaultwarden?</summary>
+        <div class="qa__a"><p>Both are independent servers for the Bitwarden apps. Vaultwarden runs on a machine or container that you keep online. ModWarden runs on Cloudflare Workers, so there is no machine to patch or keep running.</p></div>
+      </details>
+      <details class="qa" id="q-down">
+        <summary>What happens if my server is unreachable?</summary>
+        <div class="qa__a"><p>Your apps still open the encrypted copy they keep on the device, so you can read your passwords. Changes sync again when the server is back. Scheduled backups to WebDAV or S3 give you a second copy.</p></div>
+      </details>
+    </div>
+  </div>
+</section>

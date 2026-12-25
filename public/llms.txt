@@ -1,0 +1,27 @@
+# ModWarden
+
+> ModWarden is a free, open source password manager. It is a Bitwarden-compatible server that runs on Cloudflare Workers, with its own web vault. The official Bitwarden apps connect to it as a self-hosted server. It is an independent project, not affiliated with Bitwarden Inc.
+
+Key facts:
+
+- Price: free. Open source under LGPL-3.0. Runs on Cloudflare's free plan with no card on file (KV storage mode).
+- Works with: the official Bitwarden apps for iPhone, iPad, Android, browser extensions, desktop and the command line.
+- Encryption: vault items are encrypted on the user's device (AES-256 with HMAC-SHA256, key derived from the master password). The server stores only encrypted data.
+- Includes: web vault, offline access, one-time codes (TOTP), passkey login, two-step login, live sync, attachments, Send, import and export, scheduled backups to WebDAV or S3, several users by invite code.
+- Does not include: organizations and shared collections, SSO, SCIM, directory sync.
+- There is no hosted sign-up. Each ModWarden server is run by its own operator.
+
+## Pages
+
+- [Home]({{origin}}/): what ModWarden is
+- [Features]({{origin}}/features/): everything in the vault, and what it leaves out
+- [Apps]({{origin}}/apps/): how to connect each Bitwarden app
+- [Security]({{origin}}/security/): how encryption works and what the server can see
+- [Self-host]({{origin}}/self-host/): deploy guide for Cloudflare's free plan
+- [FAQ]({{origin}}/faq/): common questions
+- [Privacy]({{origin}}/privacy/): privacy policy of this website
+
+## Source
+
+- [Repository]({{repo}}): code, releases and README
+- [Security policy]({{repo}}/blob/main/SECURITY.md): how to report a vulnerability

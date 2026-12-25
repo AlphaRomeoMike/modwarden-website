@@ -1,0 +1,5 @@
+# ModWarden website. Everything here is public and may be crawled and indexed.
+User-agent: *
+Allow: /
+
+Sitemap: {{origin}}/sitemap.xml

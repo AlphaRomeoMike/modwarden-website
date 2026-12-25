@@ -1,0 +1,132 @@
+<!--
+{
+  "path": "/features/",
+  "title": "Features of the free ModWarden password manager",
+  "description": "Everything in the free ModWarden vault: one-time codes, passkeys, two-step login, Send, offline access and scheduled backups. Plus what it leaves out.",
+  "crumb": "Features",
+  "nav": "features"
+}
+-->
+<section class="banner">
+  <div class="container banner__grid">
+    <ol class="crumbs"><li><a href="/">Home</a></li><li aria-current="page">Features</li></ol>
+    <h1>ModWarden features</h1>
+    <p class="lead">What the free vault does, shown on real screens, and what it leaves out.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="group">
+      <h2>In the vault</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Feature</th><th scope="col">What you get</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Item types</th><td>Logins, cards, bank accounts, identities, driver licences, passports, notes and SSH keys.</td></tr>
+            <tr><th scope="row">Folders and favourites</th><td>Sort items into folders, star the ones you use most, archive the rest.</td></tr>
+            <tr><th scope="row">One-time codes</th><td>Keep the two-step secret with a login and copy the current code. Steam codes work too.</td></tr>
+            <tr><th scope="row">Generator</th><td>Passwords, passphrases, PINs, usernames, email aliases and SSH keys, made on your device.</td></tr>
+            <tr><th scope="row">Password check</th><td>Checks passwords against known breaches. The check runs in your browser and only an anonymous hash prefix leaves it.</td></tr>
+            <tr><th scope="row">Attachments</th><td>Files stored with an item, up to 25 MiB each on the free setup.</td></tr>
+            <tr><th scope="row">Send</th><td>Share a note or a file through a link.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="group">
+      <h2>Signing in</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Feature</th><th scope="col">What you get</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Master password</th><td>The one password that unlocks your vault. It never leaves your device.</td></tr>
+            <tr><th scope="row">Passkey login</th><td>Sign in to the web vault with a passkey.</td></tr>
+            <tr><th scope="row">Two-step login</th><td>An authenticator app, a YubiKey or a passkey, with one-time recovery codes.</td></tr>
+            <tr><th scope="row">Login approval</th><td>Approve a new device from one you already trust.</td></tr>
+            <tr><th scope="row">Device management</th><td>See every signed-in device, remove one, or mark it as trusted.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band on-ink">
+  <div class="container">
+    <div class="head">
+      <h2>Share without sending passwords</h2>
+      <p class="lead">A Send is a link to a note or a file. You choose when it is deleted.</p>
+    </div>
+    <div class="showcase">
+      <figure class="shot">
+        <img src="/assets/img/screens/sends-dark.webp" srcset="/assets/img/screens/sends-dark.webp 1440w, /assets/img/screens/sends-dark@2x.webp 2880w" sizes="(min-width: 90rem) 1312px, 92vw" width="1440" height="900" loading="lazy" alt="The Sends screen with a text Send and a file Send, showing access count and deletion date">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="group">
+      <h2>Across your devices</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Feature</th><th scope="col">What you get</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Bitwarden apps</th><td>iPhone, iPad, Android, browser extensions, desktop and the command line. <a href="/apps/">See the setup steps</a>.</td></tr>
+            <tr><th scope="row">Web vault</th><td>Works in any modern browser and installs as an app.</td></tr>
+            <tr><th scope="row">Offline access</th><td>The installed web vault opens without a connection.</td></tr>
+            <tr><th scope="row">Live sync</th><td>A change on one device reaches the others right away.</td></tr>
+            <tr><th scope="row">Domain rules</th><td>Treat related domains as one site, and leave out the ones you choose.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="group">
+      <h2>Looking after it</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Feature</th><th scope="col">What you get</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Scheduled backups</th><td>Incremental backups to WebDAV or S3 storage, on the schedule you set.</td></tr>
+            <tr><th scope="row">Import and export</th><td>Bitwarden JSON, CSV and ZIP files.</td></tr>
+            <tr><th scope="row">Several users</th><td>Add people with invite codes. Each person has a private vault.</td></tr>
+            <tr><th scope="row">Admin panel and logs</th><td>Manage users and invites, and read the server's own log.</td></tr>
+            <tr><th scope="row">API keys</th><td>Create and rotate keys for the command line tool.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ledger halves" aria-label="What ModWarden leaves out">
+  <div class="halves__open">
+    <h2>Good to know</h2>
+    <ul>
+      <li>Free to run <span>On Cloudflare's free plan</span></li>
+      <li>Open source <span>LGPL-3.0 licence</span></li>
+      <li>Your own account <span>Data stays in your Cloudflare</span></li>
+      <li>No tracking in the vault <span>The vault has no analytics</span></li>
+    </ul>
+  </div>
+  <div class="halves__sealed on-ink">
+    <h2>Not included</h2>
+    <ul>
+      <li>Organizations <span>No shared collections or roles</span></li>
+      <li>SSO and SCIM <span>No directory sync</span></li>
+      <li>Bitwarden support <span>ModWarden is an independent project</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band band--tint">
+  <div class="container close__grid">
+    <h2>Try it on your own account</h2>
+    <div class="actions">
+      <a class="btn" href="/self-host/" data-ev="cta_click" data-ev-params='{"cta_id":"deploy_vault","cta_location":"close"}'>Deploy your vault</a>
+      <a class="btn btn--quiet" href="{{repo}}" data-ev="generate_lead" data-ev-params='{"lead_source":"github_repo","cta_location":"close"}'>Read the source</a>
+    </div>
+  </div>
+</section>
