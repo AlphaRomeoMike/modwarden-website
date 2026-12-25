@@ -38,6 +38,11 @@ Every push to `main` runs [`.github/workflows/pages.yml`](./.github/workflows/pa
 
 The domain `modwarden.org` is set in the repository's Pages settings and in `site.json`. Its DNS records at Cloudflare point to GitHub Pages and are not proxied, so GitHub issues and renews the HTTPS certificate.
 
+Two things to know when changing that setup:
+
+- The `github-pages` environment only accepts deployments from `main`.
+- If the certificate does not appear after the DNS records change, remove the custom domain in **Settings, Pages**, save, and add it again.
+
 ## Safety rules
 
 - **No inline code.** Every page carries a Content-Security-Policy that allows scripts and styles from this site only, plus Google's tag when a visitor allows analytics. Inline `<script>`, `<style>`, `style=""` and `onclick=""` would be blocked by the browser, so the check refuses them.

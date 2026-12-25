@@ -32,7 +32,7 @@ const csp = [
   "base-uri 'self'",
   "form-action 'self'",
   'upgrade-insecure-requests',
-].join('; ');
+].join('; ') + ';';
 
 const wordmark = 'M7 73 L7 7 L37 52 L67 7 L67 73 M93 54 a19 19 0 1 0 38 0 a19 19 0 1 0 -38 0 M157 54 a19 19 0 1 0 38 0 a19 19 0 1 0 -38 0 M195 7 L195 73 M223 7 L241 73 L261 22 L281 73 L299 7 M325 54 a19 19 0 1 0 38 0 a19 19 0 1 0 -38 0 M363 35 L363 73 M389 73 L389 56 A21 21 0 0 1 410 35 L414 35 M438 54 a19 19 0 1 0 38 0 a19 19 0 1 0 -38 0 M476 7 L476 73 M502 54 L540 54 A19 19 0 1 0 534.4 67.4 M566 35 L566 73 M566 56 A19 19 0 0 1 604 56 L604 73';
 const wordmarkSvg = (cls, label) => `<svg class="${cls}" viewBox="0 0 611 80" fill="none" ${label ? `role="img" aria-label="${label}"` : 'aria-hidden="true"'}><path d="${wordmark}" stroke="currentColor" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
